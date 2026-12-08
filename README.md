@@ -19,6 +19,7 @@ Java 17 · JavaFX 21 · Maven · Scene Builder · VS Code
     mvn javafx:run
 
 ## Struktur Project
+```text
    character-manager-fx-kelompok-8/
 ├── Screenshot/
 │   ├── 01-kosong.png
@@ -45,6 +46,7 @@ Java 17 · JavaFX 21 · Maven · Scene Builder · VS Code
 ├── CONTRACT.md
 ├── pom.xml
 └── README.md
+```
 
 ## Alur MVC (tombol Simpan)
 View (klik Simpan) -> Controller.handleSave() -> Model.addCharacter()
